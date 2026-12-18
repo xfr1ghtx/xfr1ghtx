@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:8957e5&height=150&section=header&text=Stepan%20Potapov&fontSize=44&fontColor=ffffff&fontAlignY=40" alt="Stepan Potapov" width="100%">
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=1200&color=8957E5&center=true&vCenter=true&width=600&lines=Software+engineer+at+Yandex;Studied+at+HITs%2C+Tomsk+State+University" alt="Software engineer at Yandex. Studied at the Higher IT School (HITs), Tomsk State University.">
 </p>
 
