@@ -21,3 +21,10 @@
     <img src="https://streak-stats.demolab.com?user=xfr1ghtx&hide_border=true" alt="GitHub streak">
   </picture>
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xfr1ghtx/xfr1ghtx/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/xfr1ghtx/xfr1ghtx/output/github-snake.svg" alt="Contribution grid with a snake animation">
+  </picture>
+</p>
